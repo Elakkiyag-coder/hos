@@ -1,0 +1,343 @@
+body{
+    margin:2rem;
+    padding:3rem 4rem;
+    box-sizing: border-box;
+    border: 2px solid black;
+   
+}
+header{
+    /* padding:1rem 3rem;
+    margin:2rem; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* position: fixed;
+    z-index: 1; */
+    gap: 200px;
+    background-color: white;
+}
+
+.head a{
+    text-decoration: none;
+    color:rgb(8, 32, 138);
+    font-size: 1.2rem;
+}
+.title a{
+    text-decoration: none;
+    color: rgb(0, 98, 255);
+    font-size: 1.6rem;   
+}
+.head ul{
+    display: flex;
+    padding: 20px 40px;
+    margin: auto;
+    list-style: none;
+    align-items: center;
+    border: 1px solid grey;
+    border-radius:50px;
+    gap: 70px;  
+}
+.head li{
+    margin: 0;
+} 
+.head ul li a:hover{
+    background-color: rgb(0, 98, 255);
+    color: white;
+    border-radius: 40px;
+    padding: 1rem 1rem; 
+}
+
+/*hero*/
+
+
+.nav a{
+   text-decoration: none;
+   color: white;
+    padding: 20px 20px;
+   font-size: 1.3em;
+   border: 1px solid white;
+   background-color:rgb(0, 98, 255);
+   border-radius: 50px;
+   margin-top: 10px;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 8rem;
+    gap: 35px;
+    float: left;
+}
+.content h2{
+    font-size: 3.5rem;
+}
+.content h2 span{
+    color:rgb(0, 98, 255);
+}
+.nav a:hover{
+    background-color: white;
+    border: 1px solid rgb(0, 98, 255);
+    color: rgb(0, 98, 255);
+    
+}
+.doc{
+ padding-top: 7rem;
+ padding-left: 2rem;
+ 
+}
+img{
+    border-radius: 50%; 
+}
+.content2{
+    display: flex;
+}
+.content2 p{
+    /* text-wrap: wrap; */
+    padding-top: 15rem;
+    font-size: 1.5rem;
+    left: 2rem;
+    padding-left: 2rem;
+    line-height: 1.6;
+    color: rgb(8, 32, 138);
+}
+
+/*headings*/
+
+.headings{
+    text-align: center;
+    padding-top: 4rem;
+}
+.headings h4{
+    color: rgb(0, 98, 255);
+    font-size: 1.2rem;
+}
+.headings h3{
+    color:rgb(8, 32, 138);
+    font-size: 2rem;
+}
+.headings p{
+    font-size: 1.2rem;
+     color:rgb(8, 32, 138);
+     /* justify-content:center; */
+     text-align: center;
+     line-height: 40px;
+}
+
+/*flex*/
+
+.parent1{
+     padding-top:4rem ;
+    display: flex;
+    gap:8rem;
+    
+    
+}
+.parent2{
+    padding-top:7rem ;
+    display: flex;
+    gap:8rem;
+}
+.ser1,.ser2,.ser3,.ser4,.ser5,.ser6{
+    border:2px solid whitesmoke; 
+    box-shadow: 2px 2px 3px rgba(128, 128, 128, 0.479);
+    border-radius: 20px;
+    padding: 1.2rem;
+}
+.ser1,.ser2,.ser3,.ser4,.ser5,.ser6 {
+    text-align: center;
+}
+.ser1,.ser2,.ser3,.ser4,.ser5,.ser6 {
+     text-decoration: none;
+    padding: 20px 20px;
+   font-size: 1.3em;
+     color:rgb(8, 32, 138);
+   border-radius: 50px;
+}
+.parent1 a{
+    border: 2px solid ;
+    padding:10px 10px;
+   text-decoration: none;
+    background-color: rgb(0, 98, 255);
+    color: white;
+    border-radius: 40px;
+}
+
+.parent2 a{
+     border: 2px solid ;
+    padding:10px 10px;
+   text-decoration: none;
+    background-color: rgb(0, 98, 255);
+    color: white;
+    border-radius: 40px;
+}
+.parent1 a:hover{
+    background-color: white;
+    color:  rgb(0, 98, 255);
+    border: 2px solid  rgb(0, 98, 255);
+} 
+.parent2 a:hover{
+    background-color: white;
+    color:  rgb(0, 98, 255);
+    border: 2px solid  rgb(0, 98, 255);
+} 
+/*hero3*/
+
+
+
+.exp1{
+   
+    display: inline-block;
+    text-wrap: wrap;
+    width:300px;
+    line-height: 30px;
+}
+.exp2{
+    
+    display: inline-block;
+    text-wrap: wrap;
+    width:300px;
+    line-height: 30px;
+}
+.exp3{
+   
+    display: inline-block;
+    text-wrap: wrap;
+    width:300px;
+    line-height: 30px;
+}
+.child1{
+    display: flex;
+    gap:12rem;
+    margin-top:5rem;
+}
+.child1 h2,h3{
+    text-align: center;  
+}
+.child1 h2{
+    color:rgb(0, 98, 255);
+    font-size: 3rem;
+}
+.child1 h3{
+    color:rgb(8, 32, 138);
+    font-size: 1.3rem; 
+    text-align: justify;
+}
+.text h4{
+    color:rgb(8, 32, 138);
+    font-size: 3.2rem;
+  
+}
+.text a{
+    text-decoration: none;
+    padding:15px 20px;
+    border-radius: 40px;
+    background-color:rgb(0, 98, 255);
+    color: white;
+    font-size: 1.5rem;
+}
+.text{
+    text-align: center;
+}
+
+/*hero4*/
+
+.hero{
+    display: flex;
+    margin-top: 9rem;
+}
+.hero .txt{
+     font-size: 1.5rem;
+    text-align: center;
+    padding-left: 3rem;
+    line-height: 1.6;
+    color: rgb(8, 32, 138);
+    margin-top: 6rem;
+}
+.hero a{
+    text-decoration: none;
+    padding:15px 20px;
+    border-radius: 40px;
+    background-color:rgb(0, 98, 255);
+    color: white;
+    font-size: 1.5rem;
+}
+.hero a:hover{
+     background-color: white;
+    color:  rgb(0, 98, 255);
+    border: 2px solid  rgb(0, 98, 255);
+}
+
+/*footer*/
+
+
+.footer1{
+     border:2px solid whitesmoke; 
+    box-shadow: 2px 2px 3px 3px rgba(128, 128, 128, 0.479);
+    text-align: center;
+    margin-top: 5rem;
+    border-radius: 40px;
+    padding:30px 0px;
+}
+.footer1 p{
+    font-size: 3rem;
+    color: rgb(8, 32, 138);   
+}
+.footer1 a{
+      text-decoration: none;
+     padding:15px 20px;
+    border-radius: 40px;
+    background-color:rgb(0, 98, 255);
+    color: white;
+    font-size: 1.5rem; 
+}
+.footer1 a:hover{
+    background-color: white;
+    color:  rgb(0, 98, 255);
+    border: 2px solid  rgb(0, 98, 255);
+}
+.child2{
+    display: flex;
+    gap:16rem;
+    margin-top:5rem;
+}
+.child2 h4,h5{
+    text-align: center;  
+}
+.child2 h4{
+    color:rgb(0, 98, 255);
+    font-size: 1.4rem;
+}
+.child2 h5{
+    color:rgb(8, 32, 138);
+    font-size: 1.3rem; 
+    text-align: center;
+}
+.child2 .f2 a{
+    
+   text-decoration: none;
+     padding:15px 20px;
+    border-radius: 40px;
+    background-color:rgb(0, 98, 255);
+    color: white;
+    font-size: 1.5rem; 
+  
+}
+.child2 .f2 a:hover{
+     background-color: white;
+    color:  rgb(0, 98, 255);
+    border: 2px solid  rgb(0, 98, 255);
+}
+.copy{
+    text-align: center;
+    margin-top: 5rem;
+}
+.text a:hover{
+       background-color: white;
+    color:  rgb(0, 98, 255);
+    border: 2px solid  rgb(0, 98, 255);
+}
+
+
+
+
